@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Dashboard</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f5f9;
+            text-align: center;
+            padding-top: 100px;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            width: 350px;
+            margin: auto;
+            border-radius: 10px;
+        }
+        button {
+            padding: 12px 25px;
+            background: #dc2626;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Welcome!</h1>
+
+    <h3>You have successfully logged in.</h3>
+
+    <p>This is your protected dashboard.</p>
+
+    <a th:href="@{/api/user/profile}">
+        View Profile API
+    </a>
+
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">Logout</button>
+    </form>
+
+</div>
+
+</body>
+</html>
